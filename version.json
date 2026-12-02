@@ -1,0 +1,4 @@
+{
+  "payload": "{\n  \"latest\": \"1.3.0\",\n  \"min_supported\": \"1.3.0\",\n  \"critical\": false,\n  \"deadline_days\": 15,\n  \"published_at\": \"2026-12-01\",\n  \"url\": \"https://raw.githubusercontent.com/previewlupis/preview-lupis-releases/main/descargas/Preview-Lupis-1.3.0-portable-win64.zip\",\n  \"sha256\": \"506f0db98dc16bf141c8e85b574659052b8bbe0b81b7658b748e789d5168e8e4\",\n  \"notes_es\": \"Para limpiar, nuevos sin escuchar y botón de compra\",\n  \"notes_en\": \"Clean-up, new not-heard-yet sort and buy button\",\n  \"revoked\": [\n    \"efc8daed7eb510b1\"\n  ]\n}",
+  "sig": "911770888c2e5c39f2d80b9b054cb3ef14ffe46bade4be632e9f63772b5538e3fce7b1fac3d0fd2b24e524dc716595b20ce3095c7ce79f0f74fb87d0939ae50c"
+}
